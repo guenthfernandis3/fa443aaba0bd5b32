@@ -1,0 +1,5 @@
+Video URL:
+https://guenthfernandis3.github.io/player/?list=https://raw.githubusercontent.com/guenthfernandis3/fa443aaba0bd5b32/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://guenthfernandis3.github.io/player/?list=https://raw.githubusercontent.com/guenthfernandis3/fa443aaba0bd5b32/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
